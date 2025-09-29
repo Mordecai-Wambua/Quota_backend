@@ -221,7 +221,7 @@ AUTH_KIT = {
     # Cookie Security
     'AUTH_COOKIE_SECURE': IS_PRODUCTION,
     'AUTH_COOKIE_HTTPONLY': True,
-    'AUTH_COOKIE_SAMESITE': 'Lax',
+    'AUTH_COOKIE_SAMESITE': 'None',
 
     # Redirect all email links to your frontend
     'FRONTEND_BASE_URL': env('FRONTEND_URL'),
