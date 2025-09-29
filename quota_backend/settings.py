@@ -190,7 +190,7 @@ SPECTACULAR_SETTINGS = {
 REST_FRAMEWORK = {
     'DEFAULT_RENDERER_CLASSES': [
         'rest_framework.renderers.JSONRenderer',
-        'rest_framework.renderers.BrowsableAPIRenderer',  # For development
+        # 'rest_framework.renderers.BrowsableAPIRenderer',  # For development
     ],
     'DEFAULT_AUTHENTICATION_CLASSES': [
         'auth_kit.authentication.JWTCookieAuthentication'
