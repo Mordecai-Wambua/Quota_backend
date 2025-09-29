@@ -234,8 +234,8 @@ AUTH_KIT = {
 
     # Social Auth
     'SOCIAL_LOGIN_AUTH_TYPE': 'code',
-    'SOCIAL_LOGIN_CALLBACK_BASE_URL':  'http://127.0.0.1:3000/login',
-    'SOCIAL_CONNECT_CALLBACK_BASE_URL': 'http://127.0.0.1:3000/login',
+    'SOCIAL_LOGIN_CALLBACK_BASE_URL':  env('CALLBACK', default='http://127.0.0.1:3000/login'),
+    'SOCIAL_CONNECT_CALLBACK_BASE_URL': env('CALLBACK', default='http://127.0.0.1:3000/login'),
 }
 
 # JWT settings
