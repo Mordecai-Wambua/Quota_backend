@@ -1,0 +1,11 @@
+Verify your email
+
+Hi {{ user.first_name|default:user.email }},
+
+Thanks for creating an account. Visit the link below to verify your email and complete setup:
+
+{{ verify_url }}
+
+This link will expire in {{ expiry_hours }} hour{{ expiry_hours|pluralize }}.
+
+If you didn't request this, you can safely ignore this message.

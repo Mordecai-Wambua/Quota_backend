@@ -1,0 +1,13 @@
+{% extends "emails/base.html" %}
+{% block content %}
+  <h1 class="headline">Verify your email</h1>
+  <p class="lead">Hi {{ user.first_name|default:user.email }},</p>
+
+  <p>Thanks for creating an account. Click the button below to confirm your email address and finish setting up your account.</p>
+
+  <p style="margin-top:18px;">
+    <a class="btn" href="{{ verify_url }}" target="_blank" rel="noopener">Verify email</a>
+  </p>
+
+  <p class="muted">This link will expire in {{ expiry_hours }} hour{{ expiry_hours|pluralize }}.</p>
+{% endblock %}
